@@ -52,7 +52,7 @@
     "prettier": "^3.9.10",
     "protobufjs-cli": "^2.7.1",
     "quicktype": "^26.0.0",
-    "testcontainers": "^12.2.0",
+    "testcontainers": "^12.2.1",
     "ts-jest": "^29.4.15",
     "typescript": "^7.0.2"
   },
