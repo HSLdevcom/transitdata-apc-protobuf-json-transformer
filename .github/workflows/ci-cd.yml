@@ -17,7 +17,7 @@ permissions:
 jobs:
   build-check-test-push:
     name: Build, check, test, push
-    uses: HSLdevcom/transitdata-shared-workflows/.github/workflows/ci-cd-typescript.yml@1.1.0
+    uses: HSLdevcom/transitdata-shared-workflows/.github/workflows/ci-cd-typescript.yml@1.1.1
     secrets: inherit
     with:
       checkAndTestOutsideDocker: true
